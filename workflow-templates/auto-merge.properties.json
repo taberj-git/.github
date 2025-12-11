@@ -1,0 +1,7 @@
+{
+  "name": "Auto-merge Workflow",
+  "description": "Automatically merge PRs to dev when labeled with 'auto-merge' and all checks pass",
+  "iconName": "merge",
+  "categories": ["Automation"],
+  "filePatterns": ["^\\.github/workflows/.*\\.ya?ml$"]
+}

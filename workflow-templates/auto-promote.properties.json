@@ -1,0 +1,7 @@
+{
+  "name": "Auto-promote to Main",
+  "description": "Automatically create PRs to promote dev branch to main for production releases",
+  "iconName": "rocket",
+  "categories": ["Automation", "Deployment"],
+  "filePatterns": ["^\\.github/workflows/.*\\.ya?ml$"]
+}
